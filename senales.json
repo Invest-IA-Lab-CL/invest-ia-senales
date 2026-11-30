@@ -1,12 +1,12 @@
 {
   "aviso": "Simulación educativa sin dinero real. No es recomendación de inversión.",
   "fecha_ultimo_cierre": "2026-11-30",
-  "generado_utc": "2026-11-30T22:04:39Z",
+  "generado_utc": "2026-11-30T23:14:03Z",
   "ultimo_cierre_es_fin_de_mes": true,
   "regimen_spy": {
     "tendencia": "sobre",
     "cierre": 732.919983,
-    "sma200": 731.265388,
+    "sma200": 731.265387,
     "vol_21d": 0.317327
   },
   "referencia": {
@@ -60,7 +60,7 @@
       "grupo": "EEUU",
       "cierre": 732.919983,
       "fecha_cierre": "2026-11-30",
-      "sma200": 731.265388,
+      "sma200": 731.265387,
       "ret_1m": -0.047364,
       "ret_6m": -0.028881,
       "ret_12m": 0.089965,
@@ -82,7 +82,7 @@
       "grupo": "EEUU",
       "cierre": 273.600006,
       "fecha_cierre": "2026-11-30",
-      "sma200": 278.858459,
+      "sma200": 278.858457,
       "ret_1m": -0.036654,
       "ret_6m": -0.048492,
       "ret_12m": 0.117589,
@@ -291,7 +291,7 @@
       "grupo": "Bonos",
       "cierre": 81.510002,
       "fecha_cierre": "2026-11-30",
-      "sma200": 82.533979,
+      "sma200": 82.533978,
       "ret_1m": 0.004455,
       "ret_6m": -0.027309,
       "ret_12m": -0.058456,
@@ -399,13 +399,13 @@
     },
     "BTC-USD": {
       "grupo": "Cripto",
-      "cierre": 59031.261719,
+      "cierre": 59531.410156,
       "fecha_cierre": "2026-11-30",
-      "sma200": 71908.363906,
-      "ret_1m": -0.241001,
-      "ret_6m": -0.172302,
-      "ret_12m": -0.347853,
-      "vol_1m": 0.417097,
+      "sma200": 71910.864648,
+      "ret_1m": -0.23457,
+      "ret_6m": -0.165289,
+      "ret_12m": -0.342328,
+      "vol_1m": 0.417788,
       "tendencia": "bajo"
     }
   }
