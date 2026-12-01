@@ -1,12 +1,12 @@
 {
   "aviso": "Simulación educativa sin dinero real. No es recomendación de inversión.",
   "fecha_ultimo_cierre": "2026-12-01",
-  "generado_utc": "2026-12-01T22:48:08Z",
+  "generado_utc": "2026-12-01T23:45:43Z",
   "ultimo_cierre_es_fin_de_mes": false,
   "regimen_spy": {
     "tendencia": "sobre",
     "cierre": 739.049988,
-    "sma200": 731.578306,
+    "sma200": 731.578307,
     "vol_21d": 0.314008
   },
   "referencia": {
@@ -60,7 +60,7 @@
       "grupo": "EEUU",
       "cierre": 739.049988,
       "fecha_cierre": "2026-12-01",
-      "sma200": 731.578306,
+      "sma200": 731.578307,
       "ret_1m": -0.022058,
       "ret_6m": -0.022086,
       "ret_12m": 0.093114,
@@ -71,7 +71,7 @@
       "grupo": "EEUU",
       "cierre": 670.01001,
       "fecha_cierre": "2026-12-01",
-      "sma200": 683.392142,
+      "sma200": 683.392145,
       "ret_1m": -0.02966,
       "ret_6m": -0.100132,
       "ret_12m": 0.087054,
@@ -93,7 +93,7 @@
       "grupo": "EEUU",
       "cierre": 218.589996,
       "fecha_cierre": "2026-12-01",
-      "sma200": 208.627764,
+      "sma200": 208.627765,
       "ret_1m": 0.001283,
       "ret_6m": 0.048664,
       "ret_12m": 0.159526,
@@ -115,7 +115,7 @@
       "grupo": "Sectores",
       "cierre": 56.84,
       "fecha_cierre": "2026-12-01",
-      "sma200": 53.874194,
+      "sma200": 53.874195,
       "ret_1m": 0.00584,
       "ret_6m": 0.112339,
       "ret_12m": 0.082623,
@@ -324,10 +324,10 @@
       "grupo": "Bonos",
       "cierre": 76.239998,
       "fecha_cierre": "2026-12-01",
-      "sma200": 77.450442,
+      "sma200": 77.450441,
       "ret_1m": -0.010243,
       "ret_6m": -0.022077,
-      "ret_12m": -0.001511,
+      "ret_12m": -0.00151,
       "vol_1m": 0.0465,
       "tendencia": "bajo"
     },
@@ -399,13 +399,13 @@
     },
     "BTC-USD": {
       "grupo": "Cripto",
-      "cierre": 59684.511719,
+      "cierre": 59495.949219,
       "fecha_cierre": "2026-12-01",
-      "sma200": 71865.019238,
-      "ret_1m": -0.226867,
-      "ret_6m": -0.105229,
-      "ret_12m": -0.343544,
-      "vol_1m": 0.42067,
+      "sma200": 71864.076426,
+      "ret_1m": -0.229309,
+      "ret_6m": -0.108056,
+      "ret_12m": -0.345618,
+      "vol_1m": 0.419451,
       "tendencia": "bajo"
     }
   }
