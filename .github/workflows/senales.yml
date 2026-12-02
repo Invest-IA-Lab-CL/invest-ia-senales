@@ -2,8 +2,11 @@ name: senales
 
 on:
   schedule:
-    - cron: "10 21 * * 1-5"
-    - cron: "10 22 * * 1-5"   # segundo intento por si GitHub atrasa el primero
+    # Minutos fuera de :00/:10 porque GitHub atrasa mucho los cron de minutos populares.
+    # Tres intentos; si el primero ya subió senales.json, los siguientes no hacen commit.
+    - cron: "23 21 * * 1-5"
+    - cron: "53 21 * * 1-5"
+    - cron: "23 22 * * 1-5"
   workflow_dispatch:
 
 permissions:
