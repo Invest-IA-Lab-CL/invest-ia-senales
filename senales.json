@@ -1,7 +1,7 @@
 {
   "aviso": "Simulación educativa sin dinero real. No es recomendación de inversión.",
   "fecha_ultimo_cierre": "2026-12-03",
-  "generado_utc": "2026-12-03T22:59:37Z",
+  "generado_utc": "2026-12-03T23:29:30Z",
   "ultimo_cierre_es_fin_de_mes": false,
   "regimen_spy": {
     "tendencia": "sobre",
@@ -71,7 +71,7 @@
       "grupo": "EEUU",
       "cierre": 672.159973,
       "fecha_cierre": "2026-12-03",
-      "sma200": 684.069279,
+      "sma200": 684.06928,
       "ret_1m": -0.019146,
       "ret_6m": -0.09048,
       "ret_12m": 0.08572,
@@ -100,6 +100,17 @@
       "vol_1m": 0.219963,
       "tendencia": "sobre"
     },
+    "XLK": {
+      "grupo": "Sectores",
+      "cierre": 167.089996,
+      "fecha_cierre": "2026-12-03",
+      "sma200": 171.879589,
+      "ret_1m": -0.053368,
+      "ret_6m": -0.132969,
+      "ret_12m": 0.161058,
+      "vol_1m": 0.586647,
+      "tendencia": "bajo"
+    },
     "XLF": {
       "grupo": "Sectores",
       "cierre": 56.599998,
@@ -126,10 +137,10 @@
       "grupo": "Sectores",
       "cierre": 182.520004,
       "fecha_cierre": "2026-12-03",
-      "sma200": 161.133363,
+      "sma200": 161.133362,
       "ret_1m": -0.008151,
       "ret_6m": 0.210064,
-      "ret_12m": 0.20219,
+      "ret_12m": 0.202189,
       "vol_1m": 0.244439,
       "tendencia": "sobre"
     },
@@ -305,7 +316,7 @@
       "sma200": 105.089657,
       "ret_1m": -0.007231,
       "ret_6m": -0.034748,
-      "ret_12m": -0.030849,
+      "ret_12m": -0.03085,
       "vol_1m": 0.071536,
       "tendencia": "bajo"
     },
@@ -313,7 +324,7 @@
       "grupo": "Bonos",
       "cierre": 76.330002,
       "fecha_cierre": "2026-12-03",
-      "sma200": 77.440435,
+      "sma200": 77.440434,
       "ret_1m": -0.008444,
       "ret_6m": -0.020064,
       "ret_12m": -0.000394,
@@ -382,19 +393,19 @@
       "sma200": 93.969771,
       "ret_1m": 0.007473,
       "ret_6m": 0.01354,
-      "ret_12m": 0.104152,
+      "ret_12m": 0.104153,
       "vol_1m": 0.19043,
       "tendencia": "sobre"
     },
     "BTC-USD": {
       "grupo": "Cripto",
-      "cierre": 53625.078125,
+      "cierre": 52820.640625,
       "fecha_cierre": "2026-12-03",
-      "sma200": 71757.572246,
-      "ret_1m": -0.306677,
-      "ret_6m": -0.159502,
-      "ret_12m": -0.412973,
-      "vol_1m": 0.489401,
+      "sma200": 71753.550059,
+      "ret_1m": -0.317078,
+      "ret_6m": -0.172111,
+      "ret_12m": -0.421779,
+      "vol_1m": 0.516361,
       "tendencia": "bajo"
     }
   }
