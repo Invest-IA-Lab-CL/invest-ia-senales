@@ -104,6 +104,26 @@ def descargar():
     return df[[t for t in TICKERS if t in df.columns]]
 
 
+CIERRE_NY = pd.Timedelta(hours=16, minutes=20)   # 16:00 hora de Nueva York + 20 min de margen para que el dato se asiente
+
+
+def descartar_sesion_abierta(p, ahora_utc=None):
+    """Quita la última fila si es de una sesión que aún no cierra (corrida durante el horario de mercado).
+
+    Usa siempre las 16:00 de Nueva York, también en días de cierre anticipado (13:00): así nunca se publica
+    un precio de mitad de sesión; a lo más, una corrida manual entre 13:00 y 16:20 de esos días usa el cierre anterior.
+    Devuelve (precios, descartada).
+    """
+    ahora = pd.Timestamp(ahora_utc or datetime.now(timezone.utc))
+    ahora = ahora.tz_localize("UTC") if ahora.tzinfo is None else ahora
+    ny = ahora.tz_convert("America/New_York").tz_localize(None)
+    hoy = ny.normalize()
+    ult = pd.Timestamp(p.index[-1]).normalize()
+    if ult > hoy or (ult == hoy and ny < hoy + CIERRE_NY):
+        return p.iloc[:-1], True
+    return p, False
+
+
 def r6(x):
     return None if x is None or not np.isfinite(x) else round(float(x), 6)
 
@@ -169,10 +189,13 @@ def calcular(p, ahora_utc=None):
 
 
 def main(salida="senales.json"):
-    p = descargar()
+    ahora = datetime.now(timezone.utc)
+    p, descartada = descartar_sesion_abierta(descargar(), ahora)
+    if descartada:
+        print("Sesión de hoy aún abierta: se usa el cierre anterior.")
     if len(p) < 300:
         sys.exit("Datos insuficientes.")
-    out = calcular(p)
+    out = calcular(p, ahora)
     with open(salida, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2, ensure_ascii=False)
     print(out["fecha_ultimo_cierre"], out["regimen_spy"], {k: v["pesos_objetivo"] for k, v in out["reglas_en_prueba"].items()})
