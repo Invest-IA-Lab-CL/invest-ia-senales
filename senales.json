@@ -1,12 +1,12 @@
 {
   "aviso": "Simulación educativa sin dinero real. No es recomendación de inversión.",
   "fecha_ultimo_cierre": "2026-12-08",
-  "generado_utc": "2026-12-09T19:23:46Z",
+  "generado_utc": "2026-12-09T19:26:22Z",
   "ultimo_cierre_es_fin_de_mes": false,
   "regimen_spy": {
     "tendencia": "bajo",
     "cierre": 724.359985,
-    "sma200": 732.841944,
+    "sma200": 732.841946,
     "vol_21d": 0.272946
   },
   "referencia": {
@@ -55,12 +55,20 @@
       }
     }
   },
+  "cartera": {
+    "tickers": [
+      "GOOGL",
+      "META"
+    ],
+    "sin_datos": [],
+    "nota": "Acciones de cartera.txt; sus indicadores están en universo (grupo Cartera)."
+  },
   "universo": {
     "SPY": {
       "grupo": "EEUU",
       "cierre": 724.359985,
       "fecha_cierre": "2026-12-08",
-      "sma200": 732.841944,
+      "sma200": 732.841946,
       "ret_1m": -0.014865,
       "ret_6m": -0.012239,
       "ret_12m": 0.067793,
@@ -71,7 +79,7 @@
       "grupo": "EEUU",
       "cierre": 649.72998,
       "fecha_cierre": "2026-12-08",
-      "sma200": 684.77311,
+      "sma200": 684.773109,
       "ret_1m": -0.009709,
       "ret_6m": -0.080116,
       "ret_12m": 0.043651,
@@ -173,7 +181,7 @@
       "sma200": 84.546735,
       "ret_1m": 0.021092,
       "ret_6m": 0.10853,
-      "ret_12m": 0.204489,
+      "ret_12m": 0.20449,
       "vol_1m": 0.143646,
       "tendencia": "sobre"
     },
@@ -291,7 +299,7 @@
       "grupo": "Bonos",
       "cierre": 80.379997,
       "fecha_cierre": "2026-12-08",
-      "sma200": 82.341523,
+      "sma200": 82.341522,
       "ret_1m": -0.018799,
       "ret_6m": -0.03685,
       "ret_12m": -0.048894,
@@ -315,7 +323,7 @@
       "fecha_cierre": "2026-12-08",
       "sma200": 105.021409,
       "ret_1m": -0.012437,
-      "ret_6m": -0.028384,
+      "ret_6m": -0.028383,
       "ret_12m": -0.027877,
       "vol_1m": 0.066201,
       "tendencia": "bajo"
@@ -324,7 +332,7 @@
       "grupo": "Bonos",
       "cierre": 76.209999,
       "fecha_cierre": "2026-12-08",
-      "sma200": 77.422974,
+      "sma200": 77.422975,
       "ret_1m": -0.013207,
       "ret_6m": -0.019024,
       "ret_12m": -0.003572,
@@ -407,6 +415,28 @@
       "ret_12m": -0.470873,
       "vol_1m": 0.667311,
       "tendencia": "bajo"
+    },
+    "GOOGL": {
+      "grupo": "Cartera",
+      "cierre": 284.549988,
+      "fecha_cierre": "2026-12-08",
+      "sma200": 335.082667,
+      "ret_1m": -3.7e-05,
+      "ret_6m": -0.217722,
+      "ret_12m": -0.111308,
+      "vol_1m": 0.456794,
+      "tendencia": "bajo"
+    },
+    "META": {
+      "grupo": "Cartera",
+      "cierre": 660.619995,
+      "fecha_cierre": "2026-12-08",
+      "sma200": 626.637682,
+      "ret_1m": 0.082717,
+      "ret_6m": 0.131997,
+      "ret_12m": -0.01568,
+      "vol_1m": 0.485579,
+      "tendencia": "sobre"
     }
   }
 }
