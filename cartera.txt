@@ -1,0 +1,4 @@
+# Acciones individuales que se agregan al universo de senales.json (grupo "Cartera").
+# Un ticker de Yahoo Finance por línea. Las líneas vacías y lo que va después de # se ignoran.
+GOOGL
+META

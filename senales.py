@@ -30,8 +30,29 @@ UNIVERSO = {
     "Cripto": ["BTC-USD"],
 }
 TICKERS = [t for g in UNIVERSO.values() for t in g]
+CARTERA_TXT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cartera.txt")
 INICIO_PRUEBA = "2026-11-30"
 ESTADO = "prueba hacia adelante desde 2026-11-30, no ganadora"
+
+
+def leer_cartera(ruta=CARTERA_TXT):
+    """Tickers de cartera.txt: uno por línea, # inicia comentario, sin repetidos ni los que ya están en UNIVERSO."""
+    if not os.path.exists(ruta):
+        return []
+    vistos, out = set(TICKERS), []
+    with open(ruta, encoding="utf-8") as f:
+        for linea in f:
+            t = linea.split("#", 1)[0].strip().upper()
+            if t and t not in vistos:
+                vistos.add(t)
+                out.append(t)
+    return out
+
+
+def universo_completo(cartera=None):
+    """UNIVERSO de ETF más el grupo "Cartera" (si cartera.txt trae tickers)."""
+    cartera = leer_cartera() if cartera is None else cartera
+    return {**UNIVERSO, **({"Cartera": list(cartera)} if cartera else {})}
 
 
 # --------------------------------------------------------------------------- calendario NYSE
@@ -96,12 +117,13 @@ def peso_d1(vol, objetivo=0.10):
 
 # --------------------------------------------------------------------------- datos e indicadores
 
-def descargar():
+def descargar(universo=None):
     import yfinance as yf
+    tickers = [t for g in (universo or universo_completo()).values() for t in g]
     inicio = (pd.Timestamp.today() - pd.DateOffset(years=3)).strftime("%Y-%m-%d")
-    df = yf.download(TICKERS, start=inicio, auto_adjust=True, progress=False)["Close"]
+    df = yf.download(tickers, start=inicio, auto_adjust=True, progress=False)["Close"]
     df = df.dropna(subset=["SPY"]).sort_index()   # días hábiles de EE.UU.; BTC al cierre de esos días
-    return df[[t for t in TICKERS if t in df.columns]]
+    return df[[t for t in tickers if t in df.columns]]
 
 
 CIERRE_NY = pd.Timedelta(hours=16, minutes=20)   # 16:00 hora de Nueva York + 20 min de margen para que el dato se asiente
@@ -128,11 +150,11 @@ def r6(x):
     return None if x is None or not np.isfinite(x) else round(float(x), 6)
 
 
-def indicadores(p):
+def indicadores(p, universo=None):
     sma200 = p.rolling(200, min_periods=200).mean().iloc[-1]
     v21 = p.apply(vol_anual).iloc[-1]
     out = {}
-    for g, ts in UNIVERSO.items():
+    for g, ts in (universo or UNIVERSO).items():
         for t in ts:
             if t not in p.columns or p[t].dropna().empty:
                 continue
@@ -145,7 +167,7 @@ def indicadores(p):
     return out
 
 
-def calcular(p, ahora_utc=None):
+def calcular(p, ahora_utc=None, cartera=()):
     spy = p["SPY"].dropna()
     ultimo = spy.index[-1]
     fm = fines_de_mes_oficiales(spy.index)[-1]
@@ -184,18 +206,22 @@ def calcular(p, ahora_utc=None):
                                "peso_spy_con_ultimo_cierre": round(d1_hoy, 4),
                                "nota": "pesos_objetivo es la señal oficial (fin de mes). peso_spy_con_ultimo_cierre es solo indicativo."}},
         },
-        "universo": indicadores(p),
+        "cartera": {"tickers": list(cartera),
+                    "sin_datos": [t for t in cartera if t not in p.columns or p[t].dropna().empty],
+                    "nota": "Acciones de cartera.txt; sus indicadores están en universo (grupo Cartera)."},
+        "universo": indicadores(p, universo_completo(cartera)),
     }
 
 
 def main(salida="senales.json"):
     ahora = datetime.now(timezone.utc)
-    p, descartada = descartar_sesion_abierta(descargar(), ahora)
+    cartera = leer_cartera()
+    p, descartada = descartar_sesion_abierta(descargar(universo_completo(cartera)), ahora)
     if descartada:
         print("Sesión de hoy aún abierta: se usa el cierre anterior.")
     if len(p) < 300:
         sys.exit("Datos insuficientes.")
-    out = calcular(p, ahora)
+    out = calcular(p, ahora, cartera)
     with open(salida, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2, ensure_ascii=False)
     print(out["fecha_ultimo_cierre"], out["regimen_spy"], {k: v["pesos_objetivo"] for k, v in out["reglas_en_prueba"].items()})
