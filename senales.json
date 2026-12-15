@@ -1,12 +1,12 @@
 {
   "aviso": "Simulación educativa sin dinero real. No es recomendación de inversión.",
   "fecha_ultimo_cierre": "2026-12-15",
-  "generado_utc": "2026-12-15T22:56:32Z",
+  "generado_utc": "2026-12-15T23:41:54Z",
   "ultimo_cierre_es_fin_de_mes": false,
   "regimen_spy": {
     "tendencia": "bajo",
     "cierre": 688.570007,
-    "sma200": 733.362183,
+    "sma200": 733.362182,
     "vol_21d": 0.273315
   },
   "referencia": {
@@ -68,7 +68,7 @@
       "grupo": "EEUU",
       "cierre": 688.570007,
       "fecha_cierre": "2026-12-15",
-      "sma200": 733.362183,
+      "sma200": 733.362182,
       "ret_1m": -0.087225,
       "ret_6m": -0.077662,
       "ret_12m": 0.020885,
@@ -82,7 +82,7 @@
       "sma200": 685.504957,
       "ret_1m": -0.078483,
       "ret_6m": -0.139736,
-      "ret_12m": 0.025836,
+      "ret_12m": 0.025837,
       "vol_1m": 0.40993,
       "tendencia": "bajo"
     },
@@ -280,7 +280,7 @@
       "sma200": 80.713212,
       "ret_1m": 0.007179,
       "ret_6m": 0.010489,
-      "ret_12m": 0.01933,
+      "ret_12m": 0.019329,
       "vol_1m": 0.015484,
       "tendencia": "sobre"
     },
@@ -288,10 +288,10 @@
       "grupo": "Bonos",
       "cierre": 92.169998,
       "fecha_cierre": "2026-12-15",
-      "sma200": 91.552763,
+      "sma200": 91.552764,
       "ret_1m": 0.027086,
       "ret_6m": -0.004675,
-      "ret_12m": -0.002834,
+      "ret_12m": -0.002835,
       "vol_1m": 0.057679,
       "tendencia": "sobre"
     },
@@ -332,7 +332,7 @@
       "grupo": "Bonos",
       "cierre": 76.07,
       "fecha_cierre": "2026-12-15",
-      "sma200": 77.016781,
+      "sma200": 77.016782,
       "ret_1m": -0.006184,
       "ret_6m": -0.020795,
       "ret_12m": 0.001985,
@@ -407,13 +407,13 @@
     },
     "BTC-USD": {
       "grupo": "Cripto",
-      "cierre": 45008.640625,
+      "cierre": 44295.28125,
       "fecha_cierre": "2026-12-15",
-      "sma200": 70959.553574,
-      "ret_1m": -0.340526,
-      "ret_6m": -0.313899,
-      "ret_12m": -0.501402,
-      "vol_1m": 0.746864,
+      "sma200": 70955.986777,
+      "ret_1m": -0.350978,
+      "ret_6m": -0.324774,
+      "ret_12m": -0.509305,
+      "vol_1m": 0.747907,
       "tendencia": "bajo"
     },
     "GOOGL": {
@@ -431,7 +431,7 @@
       "grupo": "Cartera",
       "cierre": 657.719971,
       "fecha_cierre": "2026-12-15",
-      "sma200": 626.470432,
+      "sma200": 626.470431,
       "ret_1m": 0.025764,
       "ret_6m": 0.097519,
       "ret_12m": 0.025186,
