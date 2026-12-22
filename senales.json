@@ -1,7 +1,7 @@
 {
   "aviso": "Simulación educativa sin dinero real. No es recomendación de inversión.",
   "fecha_ultimo_cierre": "2026-12-22",
-  "generado_utc": "2026-12-22T21:57:03Z",
+  "generado_utc": "2026-12-22T22:25:29Z",
   "ultimo_cierre_es_fin_de_mes": false,
   "regimen_spy": {
     "tendencia": "bajo",
@@ -32,7 +32,7 @@
       },
       "detalle": {
         "cierre_fin_de_mes": 730.538208,
-        "sma6_meses": 748.645823
+        "sma6_meses": 748.645813
       }
     },
     "D1": {
@@ -90,7 +90,7 @@
       "grupo": "EEUU",
       "cierre": 265.579987,
       "fecha_cierre": "2026-12-22",
-      "sma200": 278.435055,
+      "sma200": 278.435052,
       "ret_1m": 0.039153,
       "ret_6m": -0.098879,
       "ret_12m": 0.070482,
@@ -112,7 +112,7 @@
       "grupo": "Sectores",
       "cierre": 164.740005,
       "fecha_cierre": "2026-12-22",
-      "sma200": 172.954852,
+      "sma200": 172.954853,
       "ret_1m": 0.107248,
       "ret_6m": -0.097604,
       "ret_12m": 0.146869,
@@ -137,7 +137,7 @@
       "sma200": 59.553385,
       "ret_1m": 0.02231,
       "ret_6m": 0.161615,
-      "ret_12m": 0.441734,
+      "ret_12m": 0.441735,
       "vol_1m": 0.271021,
       "tendencia": "sobre"
     },
@@ -189,7 +189,7 @@
       "grupo": "Sectores",
       "cierre": 43.09,
       "fecha_cierre": "2026-12-22",
-      "sma200": 43.343471,
+      "sma200": 43.34347,
       "ret_1m": 0.017659,
       "ret_6m": -0.039014,
       "ret_12m": 0.048157,
@@ -277,9 +277,9 @@
       "grupo": "Bonos",
       "cierre": 81.07,
       "fecha_cierre": "2026-12-22",
-      "sma200": 80.470178,
+      "sma200": 80.47018,
       "ret_1m": -0.000268,
-      "ret_6m": 0.009192,
+      "ret_6m": 0.009191,
       "ret_12m": 0.015501,
       "vol_1m": 0.013748,
       "tendencia": "sobre"
@@ -299,22 +299,11 @@
       "grupo": "Bonos",
       "cierre": 79.879997,
       "fecha_cierre": "2026-12-22",
-      "sma200": 81.437744,
+      "sma200": 81.437745,
       "ret_1m": -0.01135,
       "ret_6m": -0.060062,
       "ret_12m": -0.044144,
       "vol_1m": 0.112416,
-      "tendencia": "bajo"
-    },
-    "AGG": {
-      "grupo": "Bonos",
-      "cierre": 95.330002,
-      "fecha_cierre": "2026-12-22",
-      "sma200": 95.542728,
-      "ret_1m": -0.001238,
-      "ret_6m": -0.014868,
-      "ret_12m": -0.005043,
-      "vol_1m": 0.04162,
       "tendencia": "bajo"
     },
     "LQD": {
@@ -323,7 +312,7 @@
       "fecha_cierre": "2026-12-22",
       "sma200": 103.959745,
       "ret_1m": 0.001245,
-      "ret_6m": -0.031771,
+      "ret_6m": -0.03177,
       "ret_12m": -0.01972,
       "vol_1m": 0.042189,
       "tendencia": "bajo"
@@ -407,20 +396,20 @@
     },
     "BTC-USD": {
       "grupo": "Cripto",
-      "cierre": 47948.890625,
+      "cierre": 49131.660156,
       "fecha_cierre": "2026-12-22",
-      "sma200": 70350.746777,
-      "ret_1m": -0.184529,
-      "ret_6m": -0.21389,
-      "ret_12m": -0.455766,
-      "vol_1m": 0.793807,
+      "sma200": 70356.660625,
+      "ret_1m": -0.164413,
+      "ret_6m": -0.194499,
+      "ret_12m": -0.442341,
+      "vol_1m": 0.829261,
       "tendencia": "bajo"
     },
     "GOOGL": {
       "grupo": "Cartera",
       "cierre": 289.920013,
       "fecha_cierre": "2026-12-22",
-      "sma200": 333.618545,
+      "sma200": 333.618546,
       "ret_1m": 0.093685,
       "ret_6m": -0.15917,
       "ret_12m": -0.053561,
